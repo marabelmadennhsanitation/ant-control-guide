@@ -36,3 +36,7 @@ Ant activity often follows a food or moisture source. Map visible trails, record
 [English ant assessment](https://maribsanitation.wordpress.com/en/ant-control/)
 
 [المكتبة الأم للمكافحة](https://github.com/marabelmadennhsanitation/pest-control-services) · هذه إرشادات توعوية، ليست تشخيصاً أو ضماناً للتغطية الفورية؛ تُراجع منطقة العقار وملاءمة العمل والموافقات قبل التنفيذ. لا تُنشر بيانات العملاء في Issues.
+
+## منشور توعوي مرتبط / Related educational social post
+
+- [Pinterest — مكافحة النمل في الشارقة / Ant control in Sharjah](https://www.pinterest.com/pin/1121537113495217780/) — منشور توعوي من مأرب المدينة عن مكافحة النمل في الشارقة؛ يكمّل الدليل الإقليمي ولا يُعد توثيقاً لزيارة ميدانية. / Educational regional post, not evidence of a field visit.

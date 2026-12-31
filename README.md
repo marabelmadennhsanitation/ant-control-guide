@@ -40,3 +40,11 @@ Ant activity often follows a food or moisture source. Map visible trails, record
 ## منشور توعوي مرتبط / Related educational social post
 
 - [Pinterest — مكافحة النمل في الشارقة / Ant control in Sharjah](https://www.pinterest.com/pin/1121537113495217780/) — منشور توعوي من مأرب المدينة عن مكافحة النمل في الشارقة؛ يكمّل الدليل الإقليمي ولا يُعد توثيقاً لزيارة ميدانية. / Educational regional post, not evidence of a field visit.
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [TikTok — مكافحة النمل في منازل الشارقة: لماذا يعود بعد التنظيف؟](https://www.tiktok.com/@marab_elmadennh_ph/video/7722869537414237460)
+- [TikTok — الوقاية في المطبخ: إزالة بقايا السكر وتجفيف الرف](https://www.tiktok.com/@marab_elmadennh_ph/video/7723816615913016596)
